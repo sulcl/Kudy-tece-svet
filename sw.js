@@ -1,7 +1,7 @@
 /* Kudy teče svět — offline cache.
-   Při každém publikování zvyš číslo cache (kudy-v6 -> kudy-v7 ...),
+   Při každém publikování zvyš číslo cache (kudy-v7 -> kudy-v8 ...),
    jinak se nainstalované aplikaci nová verze nenabídne. */
-const CACHE = 'kudy-v6';
+const CACHE = 'kudy-v7';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg'];
 
 self.addEventListener('install', (event) => {
