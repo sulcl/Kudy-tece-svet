@@ -22,7 +22,7 @@ mravence a lidské tělo až do buňky k endogenním ligandům a receptorům
 5. **Mravenci a slizovka** — cestičky, které se vyšlapou samy
 6. **Tělo: rozvody a rovnováha** — větvení cév, homeostáza, kost sílící pod zátěží
 7. **Poslíčci a schránky** — inzulín, adrenalin a endorfiny, vratná vazba
-   ligandu na receptor; scéna „Brzda a plyn“ ukazuje downregulaci
+   ligandu na receptor; scéna „Brzda a motor“ ukazuje downregulaci
    receptorů na příkladu alkoholu a GABA/glutamátu
 
 Každá stanice má předpověď před odhalením (bez bodů a proher), skutečnou
